@@ -1,0 +1,13 @@
+
+{
+  "name": "medtimer",
+  "version": "1.0.0",
+  "description": "LINE Bot and ESP32 MEDtimer server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
