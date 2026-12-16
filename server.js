@@ -1,4 +1,4 @@
-ล้วแทนที่โค้ดเดิมทั้งหมดด้วยโค้ดนี้
+
 const express = require("express");
 const crypto = require("crypto");
 
